@@ -92,3 +92,14 @@ Outra ferramenta de simulação bastante interessante para quem está começando
 
 ---
 
+
+
+# 🕹️ Projetos da série eletrônica do zero
+
+Aqui ficam os projetos que faço na série, com o código e o passo a passo para você montar também.
+
+## 🎵 Tocando Mario no buzzer (ep 2 da série)
+
+Pegue um **buzzer passivo** e um **Arduino**, conecte o buzzer na **porta 8** e no **GND** e rode o código na Arduino IDE.
+
+[🔗 VER TUTORIAL](projetos/tocando-mario-no-buzzer/README.md)
