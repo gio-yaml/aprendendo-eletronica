@@ -35,19 +35,16 @@ Assim, cada componente que você aprender terá uma **aplicação prática** e v
 
  **Dica:** não precisa comprar todos os componentes de uma vez. Comece com um kit que permita fazer vários projetos diferentes e vá aumentando sua coleção conforme novos projetos exigirem componentes específicos.
 
-[🔗 LINK DO KIT mais completo](https://s.shopee.com.br/AAHjSLsipW)
-Esse é o kit que eu MAIS recomendo. Ele é bem completo e já vem com um ebook de projetinhos legais para se fazer e mais sensores para poder brincar!
+[🔗 LINK DO KIT que uso na série](s.shopee.com.br/30qXZDU21Z))
+Esse é o kit que eu MAIS recomendo. Tenho usado ele na série ensinando eletrônica do zero, e posso afirmar que dá pra aprender bastante coisa com ele.
 
-[🔗 LINK DO KIT mais em conta](https://s.shopee.com.br/AUuZqzqe4o)
-Porém, caso a grana esteja curta, indico esse kitzinho. Ele vai te permitir começar a brincar também, com uma gama menor de projetos e sem o ebook, mas ainda sim ajudando no aprendizado inicial. Além disso, depois você pode completar ele com um kit de sensor.
-
-[🔗 LINK DO FERRO DE SOLDA que eu uso](https://s.shopee.com.br/9zyJG9UOQT)
+[🔗 FERRO DE SOLDA que eu uso](https://s.shopee.com.br/9zyJG9UOQT)
 Essa marca é a Hikari, uma ótima marca de ferro de solda, a mais custo-benefício. Não recomendo comprar um ferro de solda muito barato, pois dura muito menos.
 
-[🔗 LINK DO MULTÍMETRO](https://s.shopee.com.br/3LRPJx5lFN)
+[🔗 MULTÍMETRO](https://s.shopee.com.br/3LRPJx5lFN)
 Nesse link temos 3 opções de multímetro. Todos vão cumprir o papel de um multímetro, porém, o que está um pouco mais “caro“, eu acredito que acaba compensando pois é muito mais prático ter luz na tela e um apoio para visualizar o multímetro.
 
-[🔗 LINK DO ESTANHO](https://s.shopee.com.br/3LRPJx5lFN)
+[🔗 ESTANHO](https://s.shopee.com.br/3LRPJx5lFN)
 Uma ótima composição para projetos de eletrônica. O mais custo-benefício que encontrei, e o que utilizo nos projetos.
 
 
